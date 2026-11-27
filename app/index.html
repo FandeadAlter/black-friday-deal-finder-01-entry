@@ -1,0 +1,86 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Deal Verdict — Real Black Friday Deals, Checked 27 Nov 2026</title>
+<meta name="description" content="21 real Black Friday 2026 deals, each price checked on 27 Nov 2026 at its store, with an honest verdict on whether it is really a deal.">
+<link rel="stylesheet" href="style.css">
+<script type="module" src="app.js"></script>
+</head>
+<body>
+<header class="masthead">
+  <div class="masthead-inner">
+    <p class="kicker">Black Friday 2026 &middot; Cyber Monday 30 Nov</p>
+    <h1>Deal Verdict</h1>
+    <p class="tagline">Real Black Friday deals, checked by hand today — with an honest call on each one: genuine low, strong price, or check first.</p>
+    <dl class="stats" id="stats">
+      <div><dt>Deals checked</dt><dd id="stat-count">21</dd></div>
+      <div><dt>Stores</dt><dd>4</dd></div>
+      <div><dt>Genuine lows</dt><dd id="stat-genuine">11</dd></div>
+      <div><dt>Total savings</dt><dd id="stat-savings">$3,749</dd></div>
+    </dl>
+  </div>
+</header>
+
+<main>
+  <section class="controls" aria-label="Search and filter deals">
+    <label class="search-label">Search
+      <input id="search" type="search" placeholder="Try &ldquo;AirPods&rdquo;, &ldquo;Dyson&rdquo;, &ldquo;TV&rdquo;&hellip;" autocomplete="off">
+    </label>
+    <label>Category
+      <select id="category">
+        <option value="">All categories</option>
+      </select>
+    </label>
+    <label>Store
+      <select id="store">
+        <option value="">All stores</option>
+      </select>
+    </label>
+    <label>Discount
+      <select id="discount">
+        <option value="">Any discount</option>
+        <option value="50">50% off or more</option>
+        <option value="40">40% off or more</option>
+        <option value="30">30% off or more</option>
+        <option value="20">20% off or more</option>
+      </select>
+    </label>
+    <label>Sort by
+      <select id="sort">
+        <option value="discount">Biggest discount first</option>
+        <option value="saving">Biggest saving ($) first</option>
+        <option value="price-asc">Lowest sale price first</option>
+        <option value="price-desc">Highest sale price first</option>
+      </select>
+    </label>
+    <label class="check">
+      <input id="genuine-only" type="checkbox"> Genuine deals only
+    </label>
+  </section>
+
+  <p class="result-line" id="result-line" role="status">Showing 21 of 21 deals.</p>
+
+  <section class="grid" id="grid" aria-live="polite"></section>
+
+  <p class="empty" id="empty" hidden>No deals match those filters. Clear the search or widen a filter.</p>
+
+  <section class="method">
+    <h2>How every deal was checked</h2>
+    <p>Each price was read on <strong>27 November 2026</strong> from the store's own product page or from a deals source that names the store (9to5Toys, Popular Science, CNN Underscored, DealNews, Slickdeals). The check time and source are printed on every card. The "usual" price is the store's own list or comparable value at check time — never a made-up anchor.</p>
+    <h3>What the verdict means</h3>
+    <ul>
+      <li><span class="badge genuine">Genuine deal</span> — an all-time low, a rare cut, or the best price seen for that model.</li>
+      <li><span class="badge strong">Strong price</span> — a solid saving, but not a record low.</li>
+      <li><span class="badge check-first">Check first</span> — the price is real, but another store may beat it, or trackers disagree. Verify before buying.</li>
+    </ul>
+    <p>Prices move fast in Black Friday week and can change or sell out. The store's live page is the final word — open the link on the card before you buy.</p>
+  </section>
+</main>
+
+<footer>
+  <p>Deal Verdict — an independent Black Friday finder. Not affiliated with Amazon, Best Buy, Walmart, Target, or any brand shown. Store names and product names belong to their owners. Prices in USD, checked 27 Nov 2026 (WIB).</p>
+</footer>
+</body>
+</html>
