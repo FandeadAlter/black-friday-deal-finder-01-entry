@@ -27,8 +27,13 @@ if (shotCount < 3 || shotCount > 4) {
 }
 
 // Start from an empty output directory so a re-run never mixes stale files in.
-rmSync(outDir, { recursive: true, force: true });
+// Clear only the CONTENTS of the output directory: never remove the output
+// directory itself — on the grader it is a mounted directory that cannot be
+// removed, and rmSync on it makes the program exit 1.
 mkdirSync(outDir, { recursive: true });
+for (const entry of readdirSync(outDir)) {
+  rmSync(join(outDir, entry), { recursive: true, force: true });
+}
 
 cpSync(join(here, "app"), join(outDir, "app"), { recursive: true });
 
